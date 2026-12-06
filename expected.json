@@ -1,0 +1,52 @@
+{
+  "model": "Uniform over all 128 binary seven-day histories. Messages follow a fixed script.",
+  "target": "Was Wednesday flagged?",
+  "recipient_A": [
+    {
+      "message": "Three days were flagged this week.",
+      "matched_worlds": 35,
+      "prior_probability": "1/2",
+      "posterior_probability": "3/7",
+      "absolute_shift": "1/14"
+    },
+    {
+      "message": "Two of the six days other than Wednesday were flagged.",
+      "matched_worlds": 15,
+      "prior_probability": "3/7",
+      "posterior_probability": "1",
+      "absolute_shift": "4/7"
+    },
+    {
+      "message": "Exactly two flags occurred outside Wednesday.",
+      "matched_worlds": 15,
+      "prior_probability": "1",
+      "posterior_probability": "1",
+      "absolute_shift": "0"
+    }
+  ],
+  "recipient_B": [
+    {
+      "message": "Two of the six days other than Wednesday were flagged.",
+      "matched_worlds": 30,
+      "prior_probability": "1/2",
+      "posterior_probability": "1/2",
+      "absolute_shift": "0"
+    }
+  ],
+  "recipient_C_knows_Wednesday_was_flagged": [
+    {
+      "message": "Three days were flagged this week.",
+      "matched_worlds": 15,
+      "prior_probability": "1",
+      "posterior_probability": "1",
+      "absolute_shift": "0"
+    },
+    {
+      "message": "Two of the six days other than Wednesday were flagged.",
+      "matched_worlds": 15,
+      "prior_probability": "1",
+      "posterior_probability": "1",
+      "absolute_shift": "0"
+    }
+  ]
+}
